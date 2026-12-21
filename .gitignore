@@ -1,0 +1,32 @@
+# Local and generated files
+.DS_Store
+*.log
+*.swp
+.idea/
+.vscode/
+*.iml
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+/android/.gradle/
+/android/captures/
+/android/local.properties
+/android/key.properties
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+*.jks
+*.keystore
+/.tooling/
+
+# Platform caches and signing settings
+**/Flutter/ephemeral/
+**/Pods/
+**/.symlinks/
+**/xcuserdata/
+**/Generated.xcconfig
+**/flutter_export_environment.sh
